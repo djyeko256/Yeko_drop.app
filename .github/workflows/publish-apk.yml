@@ -1,0 +1,54 @@
+name: Publish Prebuilt Debug APK
+
+on:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "apk-distribution/app-debug.apk"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate prebuilt APK and SHA-256 checksum
+        run: |
+          set -euo pipefail
+          APK="apk-distribution/app-debug.apk"
+          SHA="apk-distribution/app-debug.apk.sha256"
+
+          test -f "$APK" || { echo "Error: $APK not found"; exit 1; }
+          test -s "$APK" || { echo "Error: $APK is empty"; exit 1; }
+          test -f "$SHA" || { echo "Error: $SHA not found"; exit 1; }
+
+          cd apk-distribution
+          sha256sum -c app-debug.apk.sha256
+          unzip -tq app-debug.apk
+
+      - name: Publish GitHub Release with prebuilt APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: debug-apk-build-${{ github.run_number }}-${{ github.run_attempt }}
+          SHA_FILE: apk-distribution/app-debug.apk.sha256
+        run: |
+          set -euo pipefail
+          CHECKSUM=$(awk '{print $1}' "$SHA_FILE")
+          NOTES="Prebuilt debug APK compiled inside Google AI Studio.
+
+          - Asset: \`app-debug.apk\`
+          - SHA-256: \`${CHECKSUM}\`
+          - Run: #${{ github.run_number }} (attempt ${{ github.run_attempt }})"
+
+          gh release create "$TAG" \
+            "apk-distribution/app-debug.apk#app-debug.apk" \
+            --title "YEKO DROP Debug APK (${TAG})" \
+            --notes "$NOTES" \
+            --latest

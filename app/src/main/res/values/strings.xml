@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">YEKO DROP</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_fx_rack">FX Rack</string>
+    <string name="nav_crates">Crates</string>
+
+    <string name="studio_tagline">DJ DROP &amp; FX STUDIO</string>
+    <string name="script_card_title">Drop Script</string>
+    <string name="script_hint">Yo! You are now tuned into DJ Nova, live in the mix!</string>
+    <string name="voice_section_title">Voice Engine</string>
+    <string name="voice_mode_synth">Built-In</string>
+    <string name="voice_mode_record">Record</string>
+    <string name="voice_mode_import">Import</string>
+    <string name="sfx_section_title">Sound FX Bank</string>
+    <string name="sfx_subtitle">Tap pads to audition • Select slot to layer</string>
+    <string name="btn_build_mix">Generate &amp; Open FX Rack</string>
+    <string name="btn_building_mix">Synthesizing Drop…</string>
+    <string name="btn_device_voices">Device Voices</string>
+    <string name="btn_pick_audio">Choose Audio File</string>
+    <string name="btn_export_mp3">Export MP3</string>
+    <string name="btn_save_preset">Save Preset</string>
+
+    <string name="fx_rack_title">Real-Time FX Rack</string>
+    <string name="fx_bypass_active">BYPASS (RAW)</string>
+    <string name="fx_bypass_off">FX ACTIVE</string>
+    <string name="fx_loop_label">Loop</string>
+    <string name="fx_presets_title">Filter Presets</string>
+    <string name="fx_pitch_title">Pitch Shift</string>
+    <string name="fx_reverb_title">Reverb Space</string>
+    <string name="fx_echo_title">Echo &amp; Delay</string>
+    <string name="fx_filter_title">Tone Filter</string>
+    <string name="fx_drive_title">Drive &amp; Bass</string>
+    <string name="fx_flanger_title">Flanger Sweep</string>
+    <string name="fx_master_title">Master Output</string>
+
+    <string name="crates_title">Saved Crates</string>
+    <string name="crates_empty_title">Your crate is empty</string>
+    <string name="crates_empty_body">Generate a DJ drop, dial in your custom reverb, pitch, and echo, then export it as an MP3.</string>
+    <string name="crates_empty_cta">Open Studio</string>
+
+    <string name="export_sheet_title">Export MP3 Drop</string>
+    <string name="export_title_label">Track Title</string>
+    <string name="export_bitrate_label">MP3 Quality</string>
+    <string name="export_save_music">Save to Music/YEKO DROP</string>
+    <string name="export_save_as">Save Copy As…</string>
+    <string name="export_share">Share MP3</string>
+    <string name="export_done">MP3 ready &amp; saved to Crates</string>
+
+    <string name="mic_permission_title">Microphone Access</string>
+    <string name="mic_permission_body">Grant microphone permission to record your custom DJ voice drop right in the studio.</string>
+    <string name="mic_grant_cta">Allow Mic</string>
+
+    <string name="cd_hero_banner">Dark DJ mixing booth with illuminated cyan and amber faders</string>
+    <string name="cd_empty_crate">Vinyl DJ crate and glowing cyan headphones</string>
+    <string name="cd_play_pause">Play or stop audio preview</string>
+    <string name="cd_delete_drop">Delete exported drop</string>
+    <string name="cd_share_drop">Share exported MP3</string>
+    <string name="cd_load_fx">Load drop preset into FX Rack</string>
+</resources>

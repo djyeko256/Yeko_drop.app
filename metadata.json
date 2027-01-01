@@ -1,0 +1,6 @@
+{
+  "name": "YEKO DROP",
+  "description": "Create custom DJ drops from text with AI voices, voice recording, sound effects, audio filters, and MP3 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
